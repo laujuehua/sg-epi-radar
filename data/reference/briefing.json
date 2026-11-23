@@ -1,35 +1,46 @@
 {
-  "checked_at": "2026-11-16T07:48:20+00:00",
+  "checked_at": "2026-11-23T08:41:24+00:00",
   "sources": [
     {
       "source": "WHO Disease Outbreak News",
       "status": "refreshed",
-      "checked_at": "2026-11-16T07:48:20+00:00"
+      "checked_at": "2026-11-23T08:41:24+00:00"
     },
     {
       "source": "CNA Singapore",
       "status": "refreshed",
-      "checked_at": "2026-11-16T07:48:20+00:00"
+      "checked_at": "2026-11-23T08:41:24+00:00"
     },
     {
       "source": "CNA Asia",
       "status": "refreshed",
-      "checked_at": "2026-11-16T07:48:20+00:00"
+      "checked_at": "2026-11-23T08:41:24+00:00"
     },
     {
       "source": "CNA World",
       "status": "refreshed",
-      "checked_at": "2026-11-16T07:48:20+00:00"
+      "checked_at": "2026-11-23T08:41:24+00:00"
     }
   ],
   "items": [
     {
-      "title": "Singapore\u2019s Communicable Diseases Agency named WHO collaborating centre for infection prevention and control",
-      "url": "https://www.channelnewsasia.com/singapore/cda-who-collaborating-centre-infection-prevention-ong-ye-kung-6554061",
-      "published": "2026-11-16",
-      "source": "CNA Singapore",
-      "scope": "Singapore",
-      "kind": "Media headline",
+      "title": "Ebola disease caused by Bundibugyo virus- Democratic Republic of the Congo, Kenya and Nigeria",
+      "url": "https://www.who.int/emergencies/disease-outbreak-news/2026-DON630",
+      "published": "2026-11-20",
+      "source": "WHO Disease Outbreak News",
+      "scope": "Global",
+      "kind": "Official outbreak notice",
+      "topics": [
+        "Other"
+      ]
+    },
+    {
+      "title": "Chikungunya virus disease - Switzerland",
+      "url": "https://www.who.int/emergencies/disease-outbreak-news/2026-DON627",
+      "published": "2026-11-17",
+      "source": "WHO Disease Outbreak News",
+      "scope": "Global",
+      "kind": "Official outbreak notice",
       "topics": [
         "Other"
       ]
@@ -1153,28 +1164,6 @@
       "kind": "Official outbreak notice",
       "topics": [
         "Dengue"
-      ]
-    },
-    {
-      "title": "Mpox \u2013 South Africa",
-      "url": "https://www.who.int/emergencies/disease-outbreak-news/2024-DON525",
-      "published": "2024-07-09",
-      "source": "WHO Disease Outbreak News",
-      "scope": "Global",
-      "kind": "Official outbreak notice",
-      "topics": [
-        "Mpox"
-      ]
-    },
-    {
-      "title": "Mpox - Democratic Republic of the Congo",
-      "url": "https://www.who.int/emergencies/disease-outbreak-news/2024-DON522",
-      "published": "2024-06-14",
-      "source": "WHO Disease Outbreak News",
-      "scope": "Global",
-      "kind": "Official outbreak notice",
-      "topics": [
-        "Mpox"
       ]
     }
   ],

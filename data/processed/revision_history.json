@@ -124,6 +124,15 @@
       ],
       "added_rows": 76,
       "removed_rows": 0
+    },
+    {
+      "run_at": "2026-11-23T08:41:22+00:00",
+      "snapshot_id": "1ed1832886ad2489e7fbe9b10536265b3bce75f061a79d97d7e66349b0219b3a",
+      "previous_snapshot_id": "10dae4de997e6ac58fd6e45390832fd65253af76d9d427dc883b57625a79e248",
+      "comparison_available": true,
+      "changes": [],
+      "added_rows": 0,
+      "removed_rows": 0
     }
   ]
 }
