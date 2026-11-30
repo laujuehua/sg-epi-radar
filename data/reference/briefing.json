@@ -1,28 +1,61 @@
 {
-  "checked_at": "2026-11-23T08:41:24+00:00",
+  "checked_at": "2026-11-30T09:33:06+00:00",
   "sources": [
     {
       "source": "WHO Disease Outbreak News",
       "status": "refreshed",
-      "checked_at": "2026-11-23T08:41:24+00:00"
+      "checked_at": "2026-11-30T09:33:06+00:00"
     },
     {
       "source": "CNA Singapore",
       "status": "refreshed",
-      "checked_at": "2026-11-23T08:41:24+00:00"
+      "checked_at": "2026-11-30T09:33:06+00:00"
     },
     {
       "source": "CNA Asia",
       "status": "refreshed",
-      "checked_at": "2026-11-23T08:41:24+00:00"
+      "checked_at": "2026-11-30T09:33:06+00:00"
     },
     {
       "source": "CNA World",
       "status": "refreshed",
-      "checked_at": "2026-11-23T08:41:24+00:00"
+      "checked_at": "2026-11-30T09:33:06+00:00"
     }
   ],
   "items": [
+    {
+      "title": "Snack shop Biscuit King to close after over 40 years: 'I don\u2019t have the heart to increase the price for customers'",
+      "url": "https://www.channelnewsasia.com/dining/biscuit-king-closure-6591846",
+      "published": "2026-11-30",
+      "source": "CNA Singapore",
+      "scope": "Singapore",
+      "kind": "Media headline",
+      "topics": [
+        "MERS"
+      ]
+    },
+    {
+      "title": "Influenza A(H5N1) - United States of America",
+      "url": "https://www.who.int/emergencies/disease-outbreak-news/2026-DON629",
+      "published": "2026-11-24",
+      "source": "WHO Disease Outbreak News",
+      "scope": "Global",
+      "kind": "Official outbreak notice",
+      "topics": [
+        "Influenza"
+      ]
+    },
+    {
+      "title": "Circulating vaccine-derived poliovirus type 1 \u2013 Syrian Arab Republic",
+      "url": "https://www.who.int/emergencies/disease-outbreak-news/2026-DON628",
+      "published": "2026-11-23",
+      "source": "WHO Disease Outbreak News",
+      "scope": "Global",
+      "kind": "Official outbreak notice",
+      "topics": [
+        "Other"
+      ]
+    },
     {
       "title": "Ebola disease caused by Bundibugyo virus- Democratic Republic of the Congo, Kenya and Nigeria",
       "url": "https://www.who.int/emergencies/disease-outbreak-news/2026-DON630",
@@ -1142,28 +1175,6 @@
       "kind": "Official outbreak notice",
       "topics": [
         "Mpox"
-      ]
-    },
-    {
-      "title": "Antimicrobial Resistance, Hypervirulent Klebsiella pneumoniae - Global situation",
-      "url": "https://www.who.int/emergencies/disease-outbreak-news/2024-DON527",
-      "published": "2024-07-31",
-      "source": "WHO Disease Outbreak News",
-      "scope": "Global",
-      "kind": "Official outbreak notice",
-      "topics": [
-        "Other"
-      ]
-    },
-    {
-      "title": "Dengue \u2013 Iran (Islamic Republic of)",
-      "url": "https://www.who.int/emergencies/disease-outbreak-news/2024-DON526",
-      "published": "2024-07-22",
-      "source": "WHO Disease Outbreak News",
-      "scope": "Global",
-      "kind": "Official outbreak notice",
-      "topics": [
-        "Dengue"
       ]
     }
   ],
