@@ -657,3 +657,6 @@ week_start,psi_mean,psi_max,days_unhealthy,days_with_data,band,haze_week,attenda
 2026-10-18,152.1,230,7,7,Very unhealthy,True,3091.6363636363635
 2026-10-25,90.1,150,1,7,Unhealthy,True,2798.0
 2026-11-01,74.9,89,0,7,Moderate,False,2724.0
+2026-11-08,69.1,79,0,7,Moderate,False,2730.8888888888887
+2026-11-15,57.4,66,0,7,Moderate,False,2749.090909090909
+2026-11-22,50.7,53,0,7,Moderate,False,2646.3636363636365
