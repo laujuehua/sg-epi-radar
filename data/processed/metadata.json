@@ -1,8 +1,8 @@
 {
-  "run_at": "2026-12-07T09:30:14+00:00",
+  "run_at": "2026-12-14T15:18:30+00:00",
   "bulletin_through": "2026-11-22",
-  "psi_through": "2026-12-06",
-  "psi_observed_through": "2026-12-07",
+  "psi_through": "2026-12-13",
+  "psi_observed_through": "2026-12-14",
   "n_diseases": 40,
   "n_recent_alerts": 3,
   "n_current_diseases": 38,
@@ -17,5 +17,5 @@
     "cda/bulletin_2024.xlsx",
     "cda/bulletin_2023.xls"
   ],
-  "snapshot_id": "e3ae94f77e370ecbb9b3c2febf3d4e75d726197a4acee7871cc31b5d2afe0df9"
+  "snapshot_id": "b3e0f4e59ec5f7096da7b2cf4b842d4634f92b270ed8001eb499b45be4e9e061"
 }

@@ -151,6 +151,15 @@
       "changes": [],
       "added_rows": 114,
       "removed_rows": 0
+    },
+    {
+      "run_at": "2026-12-14T15:18:30+00:00",
+      "snapshot_id": "b3e0f4e59ec5f7096da7b2cf4b842d4634f92b270ed8001eb499b45be4e9e061",
+      "previous_snapshot_id": "e3ae94f77e370ecbb9b3c2febf3d4e75d726197a4acee7871cc31b5d2afe0df9",
+      "comparison_available": true,
+      "changes": [],
+      "added_rows": 0,
+      "removed_rows": 0
     }
   ]
 }
