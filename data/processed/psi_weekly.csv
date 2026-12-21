@@ -662,4 +662,5 @@ week_start,psi_mean,psi_max,days_unhealthy,days_with_data,band,haze_week
 2026-11-22,50.7,53,0,7,Moderate,False
 2026-11-29,53.0,60,0,7,Moderate,False
 2026-12-06,55.6,60,0,7,Moderate,False
-2026-12-13,44.5,45,0,2,Good,False
+2026-12-13,42.4,45,0,7,Good,False
+2026-12-20,31.5,32,0,2,Good,False

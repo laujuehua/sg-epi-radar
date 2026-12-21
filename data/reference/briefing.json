@@ -1,28 +1,118 @@
 {
-  "checked_at": "2026-12-14T15:18:31+00:00",
+  "checked_at": "2026-12-21T06:55:04+00:00",
   "sources": [
     {
       "source": "WHO Disease Outbreak News",
       "status": "refreshed",
-      "checked_at": "2026-12-14T15:18:31+00:00"
+      "checked_at": "2026-12-21T06:55:04+00:00"
     },
     {
       "source": "CNA Singapore",
       "status": "refreshed",
-      "checked_at": "2026-12-14T15:18:31+00:00"
+      "checked_at": "2026-12-21T06:55:04+00:00"
     },
     {
       "source": "CNA Asia",
       "status": "refreshed",
-      "checked_at": "2026-12-14T15:18:31+00:00"
+      "checked_at": "2026-12-21T06:55:04+00:00"
     },
     {
       "source": "CNA World",
       "status": "refreshed",
-      "checked_at": "2026-12-14T15:18:31+00:00"
+      "checked_at": "2026-12-21T06:55:04+00:00"
     }
   ],
   "items": [
+    {
+      "title": "Kopitiam customers can enjoy 50-cent hot kopi and teh at 70 outlets all day until Dec 31",
+      "url": "https://www.channelnewsasia.com/lifestyle/dining/kopitiam-50-cents-hot-teh-kopi-2026-6728831",
+      "published": "2026-12-21",
+      "source": "CNA Singapore",
+      "scope": "Singapore",
+      "kind": "Media headline",
+      "topics": [
+        "MERS"
+      ]
+    },
+    {
+      "title": "Middle East respiratory syndrome (MERS) - China",
+      "url": "https://www.who.int/emergencies/disease-outbreak-news/2026-DON638",
+      "published": "2026-12-20",
+      "source": "WHO Disease Outbreak News",
+      "scope": "Global",
+      "kind": "Official outbreak notice",
+      "topics": [
+        "MERS",
+        "Other"
+      ]
+    },
+    {
+      "title": "Nipah virus infection-India",
+      "url": "https://www.who.int/emergencies/disease-outbreak-news/2026-DON634",
+      "published": "2026-12-19",
+      "source": "WHO Disease Outbreak News",
+      "scope": "Global",
+      "kind": "Official outbreak notice",
+      "topics": [
+        "Other"
+      ]
+    },
+    {
+      "title": "Singapore's Communicable Diseases Agency using AI to forecast COVID-19, flu activity up to 4 weeks ahead",
+      "url": "https://www.channelnewsasia.com/singapore/communicable-diseases-agency-artificial-intelligence-forecast-covid-19-flu-6725431",
+      "published": "2026-12-19",
+      "source": "CNA Singapore",
+      "scope": "Singapore",
+      "kind": "Media headline",
+      "topics": [
+        "Influenza",
+        "COVID-19"
+      ]
+    },
+    {
+      "title": "Ebola disease caused by Bundibugyo virus- Democratic Republic of the Congo",
+      "url": "https://www.who.int/emergencies/disease-outbreak-news/2026-DON636",
+      "published": "2026-12-18",
+      "source": "WHO Disease Outbreak News",
+      "scope": "Global",
+      "kind": "Official outbreak notice",
+      "topics": [
+        "Other"
+      ]
+    },
+    {
+      "title": "Mpox clade Ia-Germany",
+      "url": "https://www.who.int/emergencies/disease-outbreak-news/2026-DON633",
+      "published": "2026-12-18",
+      "source": "WHO Disease Outbreak News",
+      "scope": "Global",
+      "kind": "Official outbreak notice",
+      "topics": [
+        "Mpox"
+      ]
+    },
+    {
+      "title": "Yellow fever - WHO African Region",
+      "url": "https://www.who.int/emergencies/disease-outbreak-news/2026-DON637",
+      "published": "2026-12-18",
+      "source": "WHO Disease Outbreak News",
+      "scope": "Global",
+      "kind": "Official outbreak notice",
+      "topics": [
+        "Other"
+      ]
+    },
+    {
+      "title": "WHO\u2019s Global Public Health Intelligence Activities \u2013 2025",
+      "url": "https://www.who.int/emergencies/disease-outbreak-news/2026-DON635",
+      "published": "2026-12-15",
+      "source": "WHO Disease Outbreak News",
+      "scope": "Global",
+      "kind": "Official outbreak notice",
+      "topics": [
+        "Other"
+      ]
+    },
     {
       "title": "Ebola disease caused by Bundibugyo virus- Democratic Republic of the Congo",
       "url": "https://www.who.int/emergencies/disease-outbreak-news/2026-DON632",
@@ -1097,72 +1187,6 @@
       "kind": "Official outbreak notice",
       "topics": [
         "MERS",
-        "Other"
-      ]
-    },
-    {
-      "title": "Marburg virus disease\u2013 The Republic of Rwanda",
-      "url": "https://www.who.int/emergencies/disease-outbreak-news/2024-DON537",
-      "published": "2024-09-30",
-      "source": "WHO Disease Outbreak News",
-      "scope": "Global",
-      "kind": "Official outbreak notice",
-      "topics": [
-        "Other"
-      ]
-    },
-    {
-      "title": "Avian Influenza A(H9N2)",
-      "url": "https://www.who.int/emergencies/disease-outbreak-news/2024-DON534",
-      "published": "2024-09-20",
-      "source": "WHO Disease Outbreak News",
-      "scope": "Global",
-      "kind": "Official outbreak notice",
-      "topics": [
-        "Influenza"
-      ]
-    },
-    {
-      "title": "Influenza A(H1N1) variant virus \u2013 Viet Nam",
-      "url": "https://www.who.int/emergencies/disease-outbreak-news/2024-DON532",
-      "published": "2024-09-04",
-      "source": "WHO Disease Outbreak News",
-      "scope": "Southeast Asia / Asia",
-      "kind": "Official outbreak notice",
-      "topics": [
-        "Influenza"
-      ]
-    },
-    {
-      "title": "Avian Influenza A(H5N1)- Cambodia",
-      "url": "https://www.who.int/emergencies/disease-outbreak-news/2024-DON533",
-      "published": "2024-09-02",
-      "source": "WHO Disease Outbreak News",
-      "scope": "Southeast Asia / Asia",
-      "kind": "Official outbreak notice",
-      "topics": [
-        "Influenza"
-      ]
-    },
-    {
-      "title": "Mpox - Sweden",
-      "url": "https://www.who.int/emergencies/disease-outbreak-news/2024-DON531",
-      "published": "2024-08-30",
-      "source": "WHO Disease Outbreak News",
-      "scope": "Global",
-      "kind": "Official outbreak notice",
-      "topics": [
-        "Mpox"
-      ]
-    },
-    {
-      "title": "Oropouche virus disease - Region of the Americas",
-      "url": "https://www.who.int/emergencies/disease-outbreak-news/2024-DON530",
-      "published": "2024-08-23",
-      "source": "WHO Disease Outbreak News",
-      "scope": "Global",
-      "kind": "Official outbreak notice",
-      "topics": [
         "Other"
       ]
     }

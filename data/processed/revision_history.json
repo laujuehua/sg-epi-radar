@@ -160,6 +160,15 @@
       "changes": [],
       "added_rows": 0,
       "removed_rows": 0
+    },
+    {
+      "run_at": "2026-12-21T06:55:03+00:00",
+      "snapshot_id": "c9cd9d07642e144c78322383326ab480b3532dbcbec2e9cbec9f2cdcc64b3c9a",
+      "previous_snapshot_id": "b3e0f4e59ec5f7096da7b2cf4b842d4634f92b270ed8001eb499b45be4e9e061",
+      "comparison_available": true,
+      "changes": [],
+      "added_rows": 0,
+      "removed_rows": 0
     }
   ]
 }
